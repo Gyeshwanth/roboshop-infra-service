@@ -1,10 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <project version="4">
   <component name="ChangeListManager">
-    <list default="true" id="4dcedd14-c7a2-4154-89b0-a191883397a2" name="Changes" comment="module for infra services">
-      <change beforePath="$PROJECT_DIR$/main.tf" beforeDir="false" afterPath="$PROJECT_DIR$/main.tf" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/variable.tf" beforeDir="false" afterPath="$PROJECT_DIR$/variable.tf" afterDir="false" />
-    </list>
+    <list default="true" id="4dcedd14-c7a2-4154-89b0-a191883397a2" name="Changes" comment="added variable priority" />
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
     <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
@@ -76,6 +73,7 @@
   </component>
   <component name="VcsManagerConfiguration">
     <MESSAGE value="module for infra services" />
-    <option name="LAST_COMMIT_MESSAGE" value="module for infra services" />
+    <MESSAGE value="added variable priority" />
+    <option name="LAST_COMMIT_MESSAGE" value="added variable priority" />
   </component>
 </project>
