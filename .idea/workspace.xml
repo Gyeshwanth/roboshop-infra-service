@@ -1,7 +1,9 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <project version="4">
   <component name="ChangeListManager">
-    <list default="true" id="4dcedd14-c7a2-4154-89b0-a191883397a2" name="Changes" comment="added variable priority" />
+    <list default="true" id="4dcedd14-c7a2-4154-89b0-a191883397a2" name="Changes" comment="var ref and local ref missing now added">
+      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+    </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
     <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
@@ -10,22 +12,22 @@
   <component name="Git.Settings">
     <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
   </component>
-  <component name="GitHubPullRequestSearchHistory"><![CDATA[{
-  "lastFilter": {
-    "state": "OPEN",
-    "assignee": "Gyeshwanth"
+  <component name="GitHubPullRequestSearchHistory">{
+  &quot;lastFilter&quot;: {
+    &quot;state&quot;: &quot;OPEN&quot;,
+    &quot;assignee&quot;: &quot;Gyeshwanth&quot;
   }
-}]]></component>
-  <component name="GithubPullRequestsUISettings"><![CDATA[{
-  "selectedUrlAndAccountId": {
-    "url": "https://github.com/Gyeshwanth/roboshop-infra-service.git",
-    "accountId": "947cf148-6b6e-4ccf-aa64-b07225e703ab"
+}</component>
+  <component name="GithubPullRequestsUISettings">{
+  &quot;selectedUrlAndAccountId&quot;: {
+    &quot;url&quot;: &quot;https://github.com/Gyeshwanth/roboshop-infra-service.git&quot;,
+    &quot;accountId&quot;: &quot;947cf148-6b6e-4ccf-aa64-b07225e703ab&quot;
   }
-}]]></component>
-  <component name="ProjectColorInfo"><![CDATA[{
-  "associatedIndex": 0,
-  "fromUser": false
-}]]></component>
+}</component>
+  <component name="ProjectColorInfo">{
+  &quot;associatedIndex&quot;: 0,
+  &quot;fromUser&quot;: false
+}</component>
   <component name="ProjectId" id="3N8sYkUCfluzv0gZd8h140yfOyB" />
   <component name="ProjectViewState">
     <option name="hideEmptyMiddlePackages" value="true" />
@@ -36,11 +38,12 @@
     "Git.CreateWorkingTree.LastParentPath": "D:/Devops-84s",
     "ModuleVcsDetector.initialDetectionPerformed": "true",
     "RunOnceActivity.ShowReadmeOnStart": "true",
+    "RunOnceActivity.git.unshallow": "true",
     "RunOnceActivity.typescript.service.memoryLimit.init": "true",
     "codeWithMe.voiceChat.enabledByDefault": "false",
     "git-widget-placeholder": "master",
     "kotlin-language-version-configured": "true",
-    "last_opened_file_path": "D:/Devops-84s/terraform-aws-infra-component",
+    "last_opened_file_path": "D:/Devops-84s/roboshop-infra-service",
     "node.js.detected.package.jshint": "true",
     "node.js.selected.package.jshint": ""
   }
@@ -71,9 +74,21 @@
   <component name="TypeScriptGeneratedFilesManager">
     <option name="version" value="3" />
   </component>
+  <component name="Vcs.Log.Tabs.Properties">
+    <option name="TAB_STATES">
+      <map>
+        <entry key="MAIN">
+          <value>
+            <State />
+          </value>
+        </entry>
+      </map>
+    </option>
+  </component>
   <component name="VcsManagerConfiguration">
     <MESSAGE value="module for infra services" />
     <MESSAGE value="added variable priority" />
-    <option name="LAST_COMMIT_MESSAGE" value="added variable priority" />
+    <MESSAGE value="var ref and local ref missing now added" />
+    <option name="LAST_COMMIT_MESSAGE" value="var ref and local ref missing now added" />
   </component>
 </project>
