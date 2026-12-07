@@ -180,7 +180,7 @@ resource "aws_autoscaling_policy" "main" {
 
 resource "aws_lb_listener_rule" "catalogue" {
   listener_arn = local.alb_listener_arn
-  priority     = 10
+  priority     = var.rule_priority
 
   action {
     type             = "forward"
